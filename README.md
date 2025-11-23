@@ -25,13 +25,7 @@ All necessary Python packages are listed in the `requirements.txt` file.
 
 ## ⚙️ Setup & Installation
 
-1.  **Clone the repository:**
-    ```bash
-    git clone <your-repo-url>
-    cd <your-repo-name>
-    ```
-
-2.  **Install dependencies:**
+1.  **Install dependencies:**
     It's recommended to use a virtual environment.
     ```bash
     python -m venv .venv
@@ -39,7 +33,7 @@ All necessary Python packages are listed in the `requirements.txt` file.
     pip install -r requirements.txt
     ```
 
-3.  **Log in to Hugging Face:**
+2.  **Log in to Hugging Face:**
     You will need a Hugging Face account and an access token to download the model.
     ```bash
     huggingface-cli login
